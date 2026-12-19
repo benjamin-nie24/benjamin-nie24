@@ -1,6 +1,6 @@
 <p align="center">
   <samp><strong>Computer Science @ University of Maryland</strong></samp><br>
-  Software Engineer · SWE @ Ajamais AI
+  <samp>Software Engineer · SWE @ Ajamais AI<samp>
 </p>
 
 <p align="center">
