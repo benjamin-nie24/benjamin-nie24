@@ -1,6 +1,6 @@
 <p align="center">
   <samp><strong>Computer Science @ University of Maryland</strong></samp><br>
-  Databases · full-stack software · computational research
+  Software Engineer · SWE @ Ajamais AI
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/trombone-dark.svg">
-    <img src="./assets/trombone-light.svg" width="300" alt="Grayscale ASCII trombone rotating clockwise, with its hand slide and bell facing inward and rear tuning bow orbiting outside">
+    <img src="./assets/trombone-light.svg" width="300" alt="Trombone">
   </picture>
 </p>
 
@@ -21,6 +21,9 @@
 
 <img src="./assets/tech-stack.svg" width="494" alt="C++, Python, Java, SQL, JavaScript, TypeScript; React, Next.js, Node.js, Flask, PostgreSQL, Git, Docker, CMake">
 
-## <samp>In my free time</samp>
+## <samp>When I have free time I'm either:</samp>
 
-I play the trombone, cook, and enjoy discovering whatever hobby comes next.
+- playing the trombone
+- cooking
+- talking with friends
+- or discovering new hobbies
