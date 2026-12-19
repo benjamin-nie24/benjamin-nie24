@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="494" height="44" viewBox="0 0 494 44" role="img" aria-labelledby="title">
+  <title id="title">C++, Python, Java, SQL, JavaScript, TypeScript; React, Next.js, Node.js, Flask, PostgreSQL, Git, Docker, CMake</title>
+  <g font-family="Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600">
+    <g transform="translate(0 0)">
+      <rect width="36" height="20" fill="#365e9e"/>
+      <text x="7" y="14" fill="white">C++</text>
+    </g>
+    <g transform="translate(40 0)">
+      <rect width="58" height="20" fill="#397060"/>
+      <text x="7" y="14" fill="white">Python</text>
+    </g>
+    <g transform="translate(102 0)">
+      <rect width="44" height="20" fill="#bd6335"/>
+      <text x="7" y="14" fill="white">Java</text>
+    </g>
+    <g transform="translate(150 0)">
+      <rect width="36" height="20" fill="#605183"/>
+      <text x="7" y="14" fill="white">SQL</text>
+    </g>
+    <g transform="translate(190 0)">
+      <rect width="87" height="20" fill="#dfb934"/>
+      <text x="7" y="14" fill="#171717">JavaScript</text>
+    </g>
+    <g transform="translate(281 0)">
+      <rect width="87" height="20" fill="#3269a4"/>
+      <text x="7" y="14" fill="white">TypeScript</text>
+    </g>
+    <g transform="translate(0 24)">
+      <rect width="51" height="20" fill="#367b92"/>
+      <text x="7" y="14" fill="white">React</text>
+    </g>
+    <g transform="translate(55 24)">
+      <rect width="66" height="20" fill="#30343b"/>
+      <text x="7" y="14" fill="white">Next.js</text>
+    </g>
+    <g transform="translate(125 24)">
+      <rect width="66" height="20" fill="#497a41"/>
+      <text x="7" y="14" fill="white">Node.js</text>
+    </g>
+    <g transform="translate(195 24)">
+      <rect width="51" height="20" fill="#555963"/>
+      <text x="7" y="14" fill="white">Flask</text>
+    </g>
+    <g transform="translate(250 24)">
+      <rect width="87" height="20" fill="#456693"/>
+      <text x="7" y="14" fill="white">PostgreSQL</text>
+    </g>
+    <g transform="translate(341 24)">
+      <rect width="36" height="20" fill="#a94a42"/>
+      <text x="7" y="14" fill="white">Git</text>
+    </g>
+    <g transform="translate(381 24)">
+      <rect width="58" height="20" fill="#356f9e"/>
+      <text x="7" y="14" fill="white">Docker</text>
+    </g>
+    <g transform="translate(443 24)">
+      <rect width="51" height="20" fill="#5d5988"/>
+      <text x="7" y="14" fill="white">CMake</text>
+    </g>
+  </g>
+</svg>

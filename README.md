@@ -1,16 +1,26 @@
-## Hi there 👋
+<p align="center">
+  <samp><strong>Computer Science @ University of Maryland</strong></samp><br>
+  Databases · full-stack software · computational research
+</p>
 
-<!--
-**benjamin-nie24/benjamin-nie24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://benjamin-nie.vercel.app"><img src="./assets/contact-website.svg" width="112" alt="Website: benjamin-nie.vercel.app"></a>
+  <a href="https://github.com/benjamin-nie24"><img src="./assets/contact-github.svg" width="112" alt="GitHub: github.com/benjamin-nie24"></a>
+  <a href="mailto:benjamin.nie24@gmail.com"><img src="./assets/contact-email.svg" width="112" alt="Email: benjamin.nie24@gmail.com"></a>
+  <a href="https://benjamin-nie.vercel.app/benjamin-nie-resume.pdf"><img src="./assets/contact-resume.svg" width="112" alt="Résumé PDF"></a>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/trombone-dark.svg">
+    <img src="./assets/trombone-light.svg" width="300" alt="Grayscale ASCII trombone rotating clockwise, with its hand slide and bell facing inward and rear tuning bow orbiting outside">
+  </picture>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## <samp>Tech stack</samp>
+
+<img src="./assets/tech-stack.svg" width="494" alt="C++, Python, Java, SQL, JavaScript, TypeScript; React, Next.js, Node.js, Flask, PostgreSQL, Git, Docker, CMake">
+
+## <samp>In my free time</samp>
+
+I play the trombone, cook, and enjoy discovering whatever hobby comes next.
