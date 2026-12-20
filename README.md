@@ -1,6 +1,6 @@
 <p align="center">
   <samp><strong>Computer Science @ University of Maryland</strong></samp><br>
-  <samp>Software Engineer · SWE @ Ajamais AI<samp>
+  <samp>Software Engineer · SWE @ Ajamais AI</samp>
 </p>
 
 <p align="center">
@@ -19,11 +19,12 @@
 
 ## <samp>Tech stack</samp>
 
-<img src="./assets/tech-stack.svg" width="494" alt="C++, Python, Java, SQL, JavaScript, TypeScript; React, Next.js, Node.js, Flask, PostgreSQL, Git, Docker, CMake">
-
-## <samp>When I have free time I'm either:</samp>
-
-- playing the trombone
-- cooking
-- talking with friends
-- or discovering new hobbies
+<p>
+  <img src="./assets/tech-stack.svg" width="494" alt="C++, Python, Java, SQL, JavaScript, TypeScript; React, Next.js, Node.js, Flask, PostgreSQL, Git, Docker, CMake">
+  <br><br>
+  When I have free time I'm either:
+  <strong>playing the trombone</strong> ·
+  <strong>cooking</strong> ·
+  <strong>talking with friends</strong> ·
+  <strong>or discovering new hobbies</strong>
+</p>
